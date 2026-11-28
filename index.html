@@ -122,11 +122,25 @@
       </ul>
     <div class="player" id="player">
       <div class="player-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span>Zyllio Studio · demo</span></div>
-      <picture>
+      <video class="player-video" id="player-video" autoplay muted loop playsinline preload="metadata" width="1920" height="1080" poster="./video/zyllio-studio-en-poster.jpg" aria-label="Demo video: shipping AI-generated code to production is a responsibility, Zyllio provides the framework. AI builds the DépanPro application, you fine-tune it in the NoCode Studio and publish it, hosted in France.">
+        <source src="./video/zyllio-studio-en.webm" type="video/webm"/>
+        <source src="./video/zyllio-studio-en.mp4" type="video/mp4"/>
+      </video>
+      <picture class="player-still">
         <source media="(max-width: 700px)" srcset="./image/studio-demo-mobile.webp" width="1640" height="1788"/>
         <img src="./image/studio-demo-1304.webp" srcset="./image/studio-demo-1304.webp 1304w, ./image/studio-demo-2608.webp 2608w" sizes="min(1200px, calc(100vw - 64px))" width="2608" height="1788" decoding="async" alt="Zyllio Studio: the AI built the DépanPro application from a plain-language request, with Home, Jobs and Job detail screens"/>
       </picture>
     </div>
+    <script>
+      (function () {
+        var v = document.getElementById('player-video');
+        if (!v) return;
+        if (window.matchMedia('(max-width: 700px)').matches) { v.remove(); return; }
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          v.removeAttribute('autoplay'); v.pause(); v.controls = true;
+        }
+      })();
+    </script>
   </div>
   <div class="clients" aria-label="They trust us">
     <p>They built their applications with Zyllio</p>
