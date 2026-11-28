@@ -194,6 +194,8 @@ h3{font-size:20px;line-height:1.25;letter-spacing:-.025em}
 .player-bar .dots{display:flex;gap:6px}.player-bar .dots i{width:10px;height:10px;border-radius:50%;background:#e3e8ef}
 .player-bar>span:last-child{flex:1;text-align:center;margin-right:46px}
 .player img{display:block;width:100%;height:auto;background:#ebebeb}
+.player-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#f6f8fb}
+.player-video+.player-still{display:none}
 .hero .player{width:min(1200px,calc(100vw - 64px));margin:64px 0 0 50%;transform:translateX(-50%);text-align:left}
 
 /* ---------- Pour qui ---------- */
@@ -543,6 +545,7 @@ h3{font-size:20px;line-height:1.25;letter-spacing:-.025em}
   .uses .app-h b{font-size:15px}.uses .cats{display:none}
   .utab{padding:16px;grid-template-columns:40px 1fr;column-gap:14px}.utab .ic{width:40px;height:40px}
   .figures{padding-bottom:88px}
+  .player-video{display:none}.player-video+.player-still{display:block}
   .hero .player{width:calc(100vw - 40px);margin-top:40px;border-radius:14px}.player-bar{height:36px}.player-bar>span:last-child{display:none}
   .aud{grid-template-columns:1fr}.aud article{padding:26px 24px}
   .stats{padding:32px 20px;border-radius:24px}.stat-grid{grid-template-columns:1fr;gap:12px}.stat{padding:22px}.stat i{margin-bottom:18px}
