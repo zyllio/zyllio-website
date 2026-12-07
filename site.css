@@ -468,6 +468,8 @@ h3{font-size:20px;line-height:1.25;letter-spacing:-.025em}
 .final-alt a{display:inline-flex;align-items:center;gap:7px;color:#dbe5f3}
 .final-alt a:hover{color:#fff}
 .final-alt img{width:16px;height:16px}
+.final-alt a.final-dl{display:inline;color:#fff;font-weight:650;border-bottom:1px solid #ffffff59;padding-bottom:1px}
+.final-alt a.final-dl:hover{border-color:#fff}
 
 /* ---------- Footer ---------- */
 .footer{background:var(--paper2);border-top:1px solid var(--line);padding:72px 0 32px;font-size:14px;color:var(--muted)}
